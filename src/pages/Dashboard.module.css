@@ -1,0 +1,333 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  padding: 28px 32px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  overflow-y: auto;
+}
+
+.greeting { display: flex; flex-direction: column; gap: 4px; }
+
+.greetTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.greetSub {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.contentRow {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.leftPanel {
+  flex: 55;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.rightPanel {
+  flex: 45;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* Balance Card */
+.balanceCard {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.balanceLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.balanceAmount {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -1px;
+}
+
+.cardNumRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.cardNum {
+  font-size: 15px;
+  color: var(--text-secondary);
+  letter-spacing: 2px;
+}
+
+.mastercard {
+  display: flex;
+  align-items: center;
+}
+
+.mcCircle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  opacity: 0.88;
+}
+
+/* Income + Budget */
+.incomeRow {
+  display: flex;
+  gap: 0;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.incomeBox {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.incomeLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.incomeValue {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.divider {
+  width: 1px;
+  background: var(--border);
+  margin: 16px 0;
+}
+
+.budgetBox {
+  flex: 2;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.budgetRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.budgetDivider {
+  width: 1px;
+  background: var(--border);
+  height: 40px;
+  align-self: center;
+}
+
+.budgetLabel {
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.budgetValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.spentValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-red);
+}
+
+.progressTrack {
+  height: 6px;
+  background: var(--accent-light);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+  transition: width 0.4s;
+}
+
+/* Recent Payments */
+.recentCard {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.sectionTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.paymentList { display: flex; flex-direction: column; }
+
+.paymentRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.paymentRow.last { border-bottom: none; }
+
+.paymentLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.paymentName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.paymentMeta {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.paymentRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.paymentAmount {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.arrow {
+  font-size: 18px;
+  color: var(--text-secondary);
+}
+
+/* Stats Card */
+.statsCard {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.cardHeader .sectionTitle { margin-bottom: 0; }
+
+.daySelect {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  outline: none;
+}
+
+/* Monthly Expenses */
+.monthlyCard {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.editBtn {
+  background: transparent;
+  border: none;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.editBtn:hover { text-decoration: underline; }
+
+.expenseGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.expenseBox {
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.expenseLabel {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.expenseAmount {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+@media (max-width: 960px) {
+  .contentRow { flex-direction: column; }
+  .main { padding: 20px 16px; }
+}

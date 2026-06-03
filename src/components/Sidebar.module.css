@@ -1,0 +1,245 @@
+.sidebar {
+  width: 200px;
+  min-width: 200px;
+  min-height: 100vh;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoStar { font-size: 20px; }
+
+.logoText {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.3px;
+}
+
+.userSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.userName {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 32px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.navItem:hover {
+  background: #f4f4f9;
+  color: var(--text-primary);
+}
+
+.navItem.active {
+  background: var(--accent-light);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.navIcon { font-size: 16px; width: 20px; text-align: center; }
+
+.signOut {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.15s;
+  width: 100%;
+  text-align: left;
+}
+
+.signOut:hover { color: var(--text-red); }
+
+/* ── Notification Bell ───────────────────────────────────── */
+.bellWrap {
+  position: relative;
+  margin-left: auto;
+}
+
+.bellBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  position: relative;
+  padding: 4px 6px;
+  border-radius: 8px;
+  line-height: 1;
+  transition: background 0.15s;
+  display: flex;
+  align-items: center;
+}
+
+.bellBtn:hover {
+  background: var(--accent-light);
+}
+
+.badge {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 999px;
+  min-width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* position: fixed so it escapes sidebar's overflow-y: auto */
+.dropdown {
+  position: fixed;
+  width: 260px;
+  background: #fff;
+  border: 1px solid #e8e0ff;
+  border-radius: 14px;
+  box-shadow: 0 8px 32px rgba(108, 60, 225, 0.18);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.dropdownHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid #f0eaff;
+}
+
+.dropdownTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6c3ce1;
+}
+
+.markAllBtn {
+  background: none;
+  border: none;
+  font-size: 11px;
+  color: #6c3ce1;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.15s;
+}
+
+.markAllBtn:hover {
+  background: var(--accent-light);
+}
+
+.empty {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 13px;
+  padding: 24px 14px;
+  margin: 0;
+}
+
+.notifList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.notifItem {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f5f0ff;
+  cursor: default;
+  transition: background 0.12s;
+}
+
+.notifItem:last-child {
+  border-bottom: none;
+}
+
+.notifItem:hover {
+  background: #faf7ff;
+}
+
+.notifItem.unread {
+  background: #f3edff;
+  border-left: 3px solid #6c3ce1;
+  padding-left: 11px;
+}
+
+.notifMsg {
+  font-size: 12px;
+  color: #2d2d4a;
+  margin: 0 0 4px;
+  line-height: 1.45;
+}
+
+.notifDate {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
